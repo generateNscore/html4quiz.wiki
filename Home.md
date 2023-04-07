@@ -4,10 +4,10 @@ This package helps you to generate a number of personalized question sheets in H
 ## A. Start with a QG
 QG stands for Question Group
 
-<ul><li>Start a new python file, provided that package, quizhtml, is already installed, and copy the script below to it and save the file.</li>
+<ul><li>Start a new python file, provided that package, hf4q, is already installed, and copy the script below to it and save the file.</li>
 
 ```python
-import quizhtml
+import hf4q
 
 QGs = []
 Q = ['Submit the sum of the two integers {%vA%} and {%vB%}.',
@@ -26,12 +26,12 @@ flagShuffling = False
 figures = {}
 STDs = {'12345678': 'abc def'}
 
-a = quizhtml.work('checkups1', 'Testing', STDs, QGs, flagSample, flagChoice, flagShuffling)
-quizhtml.mkHTMLs(a, figures)
+a = hf4q.work('checkups1', 'Testing', STDs, QGs, flagSample, flagChoice, flagShuffling)
+hf4q.mkHTMLs(a, figures)
 ```
 
 <ul><li>If you run the python file, a webpage will be opened as:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex1-1.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex1-1.png">
 <br>
 <li>If it is the first time you work with Python, please stick to what is shown.</li>
 <li>If you know some Python, you can recognize some variables and values associated with them.</li>
@@ -40,9 +40,9 @@ quizhtml.mkHTMLs(a, figures)
 <ul><li>Because we have only one student and one question group (QG), we have one link in the HTML file, "index.html".</li>
 <li>The QG consists of 2 questions and we have 2 buttons of "Q-1" and "Q-2", as shown below, if you click the link.</li>
 <li>The 2 questions also corresponds to the 2 item in variable, answer.</li></ul>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex1-2.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex1-2.png">
 <br>
-<ul><li>The actual question displayed in the webpage above can be identified as the first string element of the variable Q of the first element of QGs, with the strings "&#123;&#37;vA&#37;&#125;" and "&#123;&#37;vB&#37;&#125;" being replaced with 18 and 11, respectively.</li>
+<ul><li>The actual question displayed as an webpage above can be identified as the first string element of the variable Q of the first element of QGs, with the strings "&#123;&#37;vA&#37;&#125;" and "&#123;&#37;vB&#37;&#125;" being replaced with 18 and 11, respectively.</li>
 <li>The replacement was executed according to the code provided as a string of variable A.</li>
 <br>
 <li><strong>This is the key mechanism of the heart of this package.</strong></li></ul>
@@ -54,7 +54,7 @@ flagChoice = True
 ```
 
 <ul><li>The question turns into a multiple-choices question with the choices randomly chosen, as:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex1-3.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex1-3.png">
 <br>
 <li><strong>This is another key mechanism of the heart of this package.</strong></li></ul>
 <br>
@@ -69,7 +69,7 @@ flagChoice = True
 <li>The script below is all you need.</li>
 
 ```python
-STDs=gNs._common.getStudList([csv file name], [identification heading], [name heading])
+STDs=hf4q._common.getStudList([csv file name], [identification heading], [name heading])
 ```
 
 <ul><li>Do not forget the underscore (_) in front of word "common".</li>
@@ -127,7 +127,7 @@ a.saveWork()
 
 ## D. How to save answers to a file
 
-<ul><li>When each question sheet in a HTML file is opened, a few parts can be identified as 2 parts; bottom part being the question itself and top part being the title indicating the student identification number, a combination of a <img src="https://github.com/generateNscore/quizhtml/blob/main/img/save.png"> and a text area for answers, and a series of buttons <img src="https://github.com/generateNscore/quizhtml/blob/main/img/question.png"> for questions.</li>
+<ul><li>When each question sheet in a HTML file is opened, a few parts can be identified as 2 parts; bottom part being the question itself and top part being the title indicating the student identification number, a combination of a <img src="https://github.com/generateNscore/hf4q/blob/main/img/save.png"> and a text area for answers, and a series of buttons <img src="https://github.com/generateNscore/hf4q/blob/main/img/question.png"> for questions.</li>
 <li>As each question button is clicked, the corresponding question will be displayed.</li>
 <li>For multiple choice questions, user simply click the choice then the corresponding choice number will be entered in the text area.</li>
 <ul><li>Clicking different choice changes the choice number accordingly in the text area.</li>
@@ -152,9 +152,9 @@ a.saveWork()
 
 
 ```python
-import quizhtml
+import hf4q
 
-a=quizhtml.scoreAnswerFiles('checkups1/checkups1Work.pickle', 'checkups1_text')
+a=hf4q.scoreAnswerFiles('checkups1/checkups1Work.pickle', 'checkups1_text')
 a.scoreThem()
 a.saveResults()
 
@@ -189,7 +189,7 @@ This package was originally developed for short-answer questions and several mec
 <li>To get the list of mechanisms, run the script below in Shell:</li></ul>
 
 ```python
-quizhtml.makeChoices.fns
+hf4q.makeChoices.fns
 
 ```
 
@@ -206,7 +206,7 @@ quizhtml.makeChoices.fns
 
 ```python
 
-quizhtml._common.round2MSF(123456.7890123) # 123000
+hf4q._common.round2MSF(123456.7890123) # 123000
 
 ```
 
@@ -295,7 +295,7 @@ QG = [Q, A, ('chap10', 'qg1'), 'short']
 ```
 
 <li>The question with a mathematical expression is shown below:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-1.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-1.png">
 <br>
 
 # 5. Making choices with equations
@@ -322,7 +322,7 @@ answer=[{'choices':eqs, 'ans':eqs[indx]}]'''
 ```
 
 <li>The question with choices with equations is shown below:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-2.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-2.png">
 <br>
 
 
@@ -362,13 +362,13 @@ QGs.append([Q, A, ('chap3', 'clock0'), 'short'])
 <ul><li>First of all, the Javascript script for the figure to be included should be available when the question is in use.</li>
 <ul><li>Coding Javascript is beyond the scheme of this document.</li>
 <li><strong>One warning</strong>: Please do not try to unfold the Javascript script, unless you know exactly what you are doing. Javascript does not care the indentation like Python. But there is some catches you should be aware, which is beyond the scheme.</li>
-<li>Unfolded code can be found <a href="https://github.com/generateNscore/quizhtml/blob/main/Examples/clock.py">here.</a></li></ul>
+<li>Unfolded code can be found <a href="https://github.com/generateNscore/hf4q/blob/main/Examples/clock.py">here.</a></li></ul>
 <li>Secondly, the variable that associated with the Javascript script must be included as an item of dictionary object, named in "figures", which has been empty up until now.</li>
 <li>Thirdly, the format for including a figure is a string that starts with figure followed by the name of variable for the actual figure, for example "figure(clock)", as used in the script above.</li>
 <li>Figures are always displayed at the end of the question text, as shown in the script above</li></ul>
 <br>
 <li>The multiple-choice question with a fixed figure is shown below:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-3.png"></ul>
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-3.png"></ul>
 <br>
 
 # 7. Adding a personalized figure to questions
@@ -404,7 +404,7 @@ QGs.append([Q, A, ('chap3', 'clock1'), 'short'])
 <li>The image below is the result due to the script being followed.</li>
 <li>Use the image to understand the script followed.</li>
 <br>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-4.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-4.png">
 
 ```python
 
@@ -527,8 +527,8 @@ QGs.append([Q, A, ('chap3', 'eq_graph1'), 'short'])
 ```
 
 <li>The image below shows the result for the script above:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-5.png">
-<li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/quizhtml/blob/main/Examples/graph.py">here.</a></li>
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-5.png">
+<li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/hf4q/blob/main/Examples/graph.py">here.</a></li>
 <br>
 
 ## B. Addition with shapes
@@ -554,7 +554,7 @@ QGs.append([Q, A, ('chap10', 'udf_fraction_shapes1'), 'choice'])
 
 ```
 
-<li>Unfolded code for the "addFractions" figure can be found <a href="https://github.com/generateNscore/quizhtml/blob/main/Examples/addFractions.py">here.</a></li>
+<li>Unfolded code for the "addFractions" figure can be found <a href="https://github.com/generateNscore/hf4q/blob/main/Examples/addFractions.py">here.</a></li>
 
 
 ```python
@@ -584,7 +584,7 @@ if __name__ == '__main__':
 ```
 
 <li>The image below shows the result for the question for addition of 2 shapes:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-6.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-6.png">
 <br>
 
 ## C. Division expression with integer
@@ -623,9 +623,9 @@ prms=[[50, 800], vStr]'''
 ```
 
 <li>The image below shows the result for 2 questions, one as short-answer and the other as multiple-choice, regarding elementary division expression:</li>
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-7.png">
-<img src="https://github.com/generateNscore/quizhtml/blob/main/img/ex2-7b.png">
-<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/quizhtml/blob/main/Examples/graph.py">here</a></li>
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-7.png">
+<img src="https://github.com/generateNscore/hf4q/blob/main/img/ex2-7b.png">
+<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/hf4q/blob/main/Examples/graph.py">here</a></li>
 <br>
 
 <ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li>
