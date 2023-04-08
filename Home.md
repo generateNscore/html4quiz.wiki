@@ -20,13 +20,13 @@ answer=[vA+vB, vB-vA]'''
 
 QGs.append([Q, A, ('chap1', 'qg1'), 'short'])
 
-flagSample = True
+flagPreview = True
 flagChoice = False
 flagShuffling = False
 figures = {}
 STDs = {'12345678': 'abc def'}
 
-a = hf4q.work('checkups1', 'Testing', STDs, QGs, flagSample, flagChoice, flagShuffling)
+a = hf4q.work('checkups1', 'Testing', STDs, QGs, flagPreview, flagChoice, flagShuffling)
 hf4q.mkHTMLs(a, figures)
 ```
 
@@ -119,9 +119,9 @@ a.saveWork()
 <ul><li>If you want to change it, change them accordingly from the beginning.</li></ul>
 <li>The script above means that the method saveWork(), which is part of package, is called to do the job.</li>
 <li>Before jump to save the work, there is one last flag to be discussed.</li>
-<li>It is about the variable, flagSample.</li>
+<li>It is about the variable, flagPreview.</li>
 <li>In the previous script, the variable was set True.</li>
-<ul><li>With the value of True for flagSample, an error message will appear, because there is nothing to be saved.</li></ul>
+<ul><li>With the value of True for flagPreview, an error message will appear, because there is nothing to be saved.</li></ul>
 <li>Saving the work means that a set of question sheets in HTML files is generated and saved, this is the way the package was made.</li>
 </ul></ul>
 
