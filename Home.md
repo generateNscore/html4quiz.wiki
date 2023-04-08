@@ -370,6 +370,8 @@ QGs.append([Q, A, ('chap3', 'clock0'), 'short'])
 <li>The multiple-choice question with a fixed figure is shown below:</li>
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-3.png"></ul>
 <br>
+<a href="#1--getting-started">1.  Getting started</a>
+
 
 # 7. Adding a personalized figure to questions
 Although personalizing questions have pros and cons in many aspects, one thing clear to achieve is to have security while assessing learning performance.
