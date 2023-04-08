@@ -39,7 +39,7 @@ QGs.append([Q, A, ('chap3', 'eq_graph1'), 'short'])
 
 <li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here.</a></li>
 
-## B. <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex001/Ex001/index.html">Preview</a>
+## B. <a href="https://github.com/generateNscore/htmlfilesforquiz/Examples/Ex001/Ex001/Ex001/index.html" target="_blank">Preview</a>
 
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-5.png">
 <br>
