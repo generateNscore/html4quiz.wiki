@@ -192,6 +192,7 @@ a.saveResults()
 <li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
 <li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
 <br>
+
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
 <ul><li>Unless you make a script for a set of choices, you can enjoy the mechanisms to convert questions by changing the flag, flagChoice, from False to True.</li>
