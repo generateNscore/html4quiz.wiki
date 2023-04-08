@@ -183,6 +183,21 @@ a.saveResults()
 <li>Another solution might be the Google drive, I have not used it fully but I know it is possible.</li></ul>
 <br>
 
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+
+
+
+
+
+
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
 <ul><li>Unless you make a script for a set of choices, you can enjoy the mechanisms to convert questions by changing the flag, flagChoice, from False to True.</li>
@@ -631,3 +646,52 @@ prms=[[50, 800], vStr]'''
 <br>
 
 <ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li>
+<a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#1--getting-started](https://github.com/generateNscore/htmlfilesforquiz/wiki#1--getting-started)">1.  Getting started</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#a-start-with-a-qg](https://github.com/generateNscore/htmlfilesforquiz/wiki#a-start-with-a-qg)">A. Start with a QG</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#b-get-a-list-of-students-from-a-csv-file](https://github.com/generateNscore/htmlfilesforquiz/wiki#b-get-a-list-of-students-from-a-csv-file)">B. Get a list of students from a csv file</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#c-save-the-work](https://github.com/generateNscore/htmlfilesforquiz/wiki#c-save-the-work)">C. Save the work</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#d-how-to-save-answers-to-a-file](https://github.com/generateNscore/htmlfilesforquiz/wiki#d-how-to-save-answers-to-a-file)">D. How to save answers to a file</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#e-score-the-answers](https://github.com/generateNscore/htmlfilesforquiz/wiki#e-score-the-answers)">E. Score the answers</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#f-distribute-question-sheets](https://github.com/generateNscore/htmlfilesforquiz/wiki#f-distribute-question-sheets)">F. Distribute question sheets</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#g-collecting-answer-files](https://github.com/generateNscore/htmlfilesforquiz/wiki#g-collecting-answer-files)">G. Collecting answer files</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices](https://github.com/generateNscore/htmlfilesforquiz/wiki#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices)">2. Specifying method of converting a short-answer to a set of choices</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#3-multiple-choice-questions](https://github.com/generateNscore/htmlfilesforquiz/wiki#3-multiple-choice-questions)">3. Multiple-choice questions:</a>
+      </li>
+      <li class="my-2" style="padding-left: 24px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#different-type-object-for-answer-of-mutliple-choice-questions](https://github.com/generateNscore/htmlfilesforquiz/wiki#different-type-object-for-answer-of-mutliple-choice-questions)">Different type object for answer of mutliple-choice questions</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#4-adding-a-mathematical-expression-to-question-text](https://github.com/generateNscore/htmlfilesforquiz/wiki#4-adding-a-mathematical-expression-to-question-text)">4. Adding a mathematical expression to question text</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#5-making-choices-with-equations](https://github.com/generateNscore/htmlfilesforquiz/wiki#5-making-choices-with-equations)">5. Making choices with equations</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#6-adding-a-figure-to-question](https://github.com/generateNscore/htmlfilesforquiz/wiki#6-adding-a-figure-to-question)">6. Adding a figure to question</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#7-adding-a-personalized-figure-to-questions](https://github.com/generateNscore/htmlfilesforquiz/wiki#7-adding-a-personalized-figure-to-questions)">7. Adding a personalized figure to questions</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#8-adding-figures-in-choices](https://github.com/generateNscore/htmlfilesforquiz/wiki#8-adding-figures-in-choices)">8. Adding figures in choices</a>
+      </li>
+      <li class="my-2" style="padding-left: 12px;">
+        <a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="[/generateNscore/htmlfilesforquiz/wiki#9-using-user-defined-functions](https://github.com/generateNscore/htmlfilesforquiz/wiki#9-using-user-defined-functions)">9. Using user defined functions</a>
