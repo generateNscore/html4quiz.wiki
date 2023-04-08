@@ -98,7 +98,7 @@ if __name__ == '__main__':
 
 ```
 
-## B. Preview
+## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Ex002/Ex002/Ex002/index.html" target="_blank">Preview</a>
 
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-6.png">
 <br>
@@ -141,11 +141,13 @@ prms=[[50, 800], vStr]'''
 
 ```
 
-## B. Preview
+<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here</a></li>
+
+## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Ex003/Ex003/Ex003/index.html" target="_blank">Preview</a>
+
 <li>The image below shows the result for 2 questions, one as short-answer and the other as multiple-choice, regarding elementary division expression:</li>
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7.png">
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7b.png">
-<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here</a></li>
 <br>
 
 <ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li>
