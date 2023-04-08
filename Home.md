@@ -182,7 +182,6 @@ a.saveResults()
 <li>Because every question sheet is different, it is not a problem the answer files is open to a whole class.</li></ul>
 <li>Another solution might be the Google drive, I have not used it fully but I know it is possible.</li></ul>
 <br>
-
 <ul><li><a href="#1--getting-started">1.  Getting started</a></li>
 <li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
 <li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
@@ -192,12 +191,7 @@ a.saveResults()
 <li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
 <li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
 <li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
-
-
-
-
-
-
+<br>
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
 <ul><li>Unless you make a script for a set of choices, you can enjoy the mechanisms to convert questions by changing the flag, flagChoice, from False to True.</li>
@@ -250,7 +244,17 @@ answer=[{'choices':None, 'ans':vA+vB, 'fn': 'variation0_int'}]
 <li>The value for the key '<strong>ans</strong>' is much similar to one we have been used so far.</li>
 <li>The value for the key '<strong>fn</strong>' is one of the methods listed above.</li>
 </ul></ul>
-
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
 
 # 3. Multiple-choice questions:
 So far every question mentioned above requires an answer in a number, either integer or floating number. If the flagChoice sets True, then the package calls one of prepared methods to generate randomly chosen a set of choices. We can discuss how to specify a certain method later.
@@ -286,6 +290,18 @@ QGs.append([Q, A, ('chap3', 'choices'), 'short'])
 <li>The key mechanism randomly shuffles choices before selection and it even discard the correct answer to make question without answer.</li>
 <li>Among 2 questions in the current QG, one can be remained as it is and the other can be what it was.</li></ul>
 
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
+
 # 4. Adding a mathematical expression to question text
 A mathematical expression can be inserted into question. The string, Latex expression, enclosed by a pair of tags of "EQ%" and "%EQ" is sent to http://latex.codecogs.com to get an image of the expression.
 <ul><li>The Latex expression must follow all syntax of Latex, or error messages will occur.</li>
@@ -311,6 +327,16 @@ QG = [Q, A, ('chap10', 'qg1'), 'short']
 
 <li>The question with a mathematical expression is shown below:</li>
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-1.png">
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
 <br>
 
 # 5. Making choices with equations
@@ -338,6 +364,16 @@ answer=[{'choices':eqs, 'ans':eqs[indx]}]'''
 
 <li>The question with choices with equations is shown below:</li>
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-2.png">
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
 <br>
 
 
@@ -387,6 +423,17 @@ QGs.append([Q, A, ('chap3', 'clock0'), 'short'])
 <br>
 <a href="#1--getting-started">1.  Getting started</a>
 
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
 
 # 7. Adding a personalized figure to questions
 Although personalizing questions have pros and cons in many aspects, one thing clear to achieve is to have security while assessing learning performance.
@@ -415,6 +462,17 @@ QGs.append([Q, A, ('chap3', 'clock1'), 'short'])
 ```
 
 <li>Readers can make own HTML file for the multiple-choice question with a personalized figure with the script above. Please try to see it by your self.</li>
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
 
 
 # 8. Adding figures in choices
@@ -443,6 +501,17 @@ QGs.append([Q, A, ('chap3', 'clock2'), 'short'])
 <li>Secondly, the variable, answer, has extra key-value item, and the key is "cols" with the value being the list of parameters, prms, which is the same as the value of the key "choices".</li>
 <li>Lastly, the string of "figure(clock)" does not mean to intend to draw figure at the end of question text, but it means the Javascript for "clock" will be used in figures of choices.</li></ul></ul>
 
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
 
 # 9. Using user defined functions
 You deserve a word, <strong>"Congrat!"</strong> if you read this far.
@@ -496,6 +565,17 @@ QGs.append([Q, A, ('chap1', 'qg1'), 'short'])
 <ul><li>This script certainly reduces your fear on writing string for Answer</li>
 <li>There is alternative way, too. But it is a bit complicate, thus I will put it off until when...</li></ul></ul>
 
+<br>
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
 
 
 # 10. Using Python GUI
