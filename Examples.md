@@ -2,7 +2,7 @@
 <li>Feel free to use them with proper acknowledgement where you acquired.</li>
 <br>
 
-# Ex001: Graphs of quadratic function
+# Ex001: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex001.py">Graphs of quadratic function</a>
 
 ## A. Script
 
@@ -44,7 +44,7 @@ QGs.append([Q, A, ('chap3', 'eq_graph1'), 'short'])
 <br>
 
 
-# Ex002: Addition with shapes
+# Ex002: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex002.py">Addition with shapes</a>
 
 ## A. Script
 
@@ -103,7 +103,7 @@ if __name__ == '__main__':
 <br>
 
 
-# Ex003: Division expression with integer
+# Ex003: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex003.py">Division expression with integer</a>
 
 ## A. Script
 
