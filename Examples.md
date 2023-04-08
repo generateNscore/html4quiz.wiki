@@ -1,5 +1,7 @@
-<li>Examples here demonstrates personalized and responsive questions. Scripts and previews are all can be found at ...</li>
-<li>Feel free to use them with proper acknowledgement where you acquired.</li>
+<li>Examples here demonstrates personalized and responsive questions. </li>
+<li>Every information including Scripts and previews all can be found at the provided links.</li>
+<li>Feel free to use them.</li>
+<li>I would appreciate if you could present proper acknowledgement where you acquired.</li>
 <br>
 
 # Ex001: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex001.py">Graphs of quadratic function</a>
