@@ -2,11 +2,9 @@
 <li>Feel free to use them with proper acknowledgement where you acquired.</li>
 <br>
 
-# Ex001
+# Ex001: Graphs of quadratic function
 
-## A. Graphs of quadratic function
-
-## B. Script
+## A. Script
 
 ```python
 
@@ -39,18 +37,16 @@ QGs.append([Q, A, ('chap3', 'eq_graph1'), 'short'])
 
 ```
 
-## C. Preview
+## B. Preview
 
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-5.png">
 <li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here.</a></li>
 <br>
 
 
-# Ex002
+# Ex002: Addition with shapes
 
-## A. Addition with shapes
-
-## B. Script
+## A. Script
 
 ```python
 
@@ -101,17 +97,15 @@ if __name__ == '__main__':
 
 ```
 
-## C. Preview
+## B. Preview
 
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-6.png">
 <br>
 
 
-# Ex003
+# Ex003: Division expression with integer
 
-## A. Division expression with integer
-
-## B. Script
+## A. Script
 
 ```python
 
@@ -146,8 +140,7 @@ prms=[[50, 800], vStr]'''
 
 ```
 
-
-## C. Preview
+## B. Preview
 <li>The image below shows the result for 2 questions, one as short-answer and the other as multiple-choice, regarding elementary division expression:</li>
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7.png">
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7b.png">
