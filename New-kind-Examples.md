@@ -1,0 +1,1 @@
+This section presents a series of examples of innovative developments.
