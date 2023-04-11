@@ -9,3 +9,5 @@ This section presents a series of examples of innovative developments.
 # Nk001: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001.py">Division an integer with another</a>
 
 ## A. Script
+
+## B. Preview
