@@ -12,6 +12,9 @@ This section presents a series of examples of innovative developments.
 
 ## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Nk001/Nk001/Nk001/index.html" target="_blank">Preview</a>
 
+Below is the initial screen shot of a particular question.
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001-2-a.png">
+
+Below is the screen shot after student "played" to get correct answer and pressed the button "Submit".
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001-2-b.png">
 <br>
