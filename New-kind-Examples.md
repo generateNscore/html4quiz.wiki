@@ -10,6 +10,8 @@ This section presents a series of examples of innovative developments.
 
 ## A. Script
 
+Script is too long to display here. Use the link on the title to get the script.
+
 ## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Nk001/Nk001/Nk001/index.html" target="_blank">Preview</a>
 
 Below is the initial screen shot of a particular question.
@@ -18,3 +20,13 @@ Below is the initial screen shot of a particular question.
 Below is the screen shot after student "played" to get correct answer and pressed the button "Submit".
 <img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001-2-b.png">
 <br>
+
+
+# Nk002: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk002/Nk002.py">Adding 2 vectors</a>
+
+## A. Script
+
+Script is too long to display here. Use the link on the title to get the script.
+
+## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Nk002/Nk002/Nk002/index.html" target="_blank">Preview</a>
+
