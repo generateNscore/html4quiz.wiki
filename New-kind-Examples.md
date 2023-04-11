@@ -10,4 +10,8 @@ This section presents a series of examples of innovative developments.
 
 ## A. Script
 
-## B. Preview
+## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Nk001/Nk001/Nk001/index.html" target="_blank">Preview</a>
+
+<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001-2-a.png">
+<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk001/Nk001-2-b.png">
+<br>
