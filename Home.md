@@ -196,7 +196,7 @@ a.saveResults()
 ## H. Download Json file of Javascript code for figure contents
 
 After some trials, the procedure to upload/download Javascript codes for figures has been finalized.
-<ul><li>All Javascript scripts will be uploaded to a <a href="https://github.com/generateNscore/htmlfilesforquiz/JS">folder</a> with names corresponding to variable names.</li>
+<ul><li>All Javascript scripts will be uploaded to a <a href="https://github.com/generateNscore/htmlfilesforquiz/JS/">folder</a> with names corresponding to variable names.</li>
 <li>The scripts are saved in JSON files, not Python files.</li>
 <li>The following python script can be used to download Json file and to get the Javascript code, </li>
 <ul><li>For example, to download the Javascript script of "clock",</li>
