@@ -193,6 +193,21 @@ a.saveResults()
 <li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
 <br>
 
+## H. Download Json file of Javascript code for figure contents
+
+After some trials, the procedure to upload/download Javascript codes for figures has been finalized.
+<li>All Javascript scripts will be uploaded to a <a href="https://github.com/generateNscore/htmlfilesforquiz/JS">folder</a> with names corresponding to variable names.</li>
+<li>The scripts are saved in JSON files, not Python files.</li>
+<li>The following python script can be used to download Json file and to get the Javascript code, </li>
+<ul><li>For example, to download the Javascript script of "clock",</li>
+
+```python
+
+figures = {'clock': hf4q._common.getFigure('clock')}
+
+```
+</ul></ul>
+
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
 <ul><li>Unless you make a script for a set of choices, you can enjoy the mechanisms to convert questions by changing the flag, flagChoice, from False to True.</li>
