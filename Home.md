@@ -206,7 +206,22 @@ After some trials, the procedure to upload/download Javascript codes for figures
 figures = {'clock': hf4q._common.getFigure('clock')}
 
 ```
+
+</ul>
+<ul><li>Alternatively, the following python script will get you the Javascript of "clock" in json file:</li>
+
+```python
+
+import json
+from urllib.request import urlopen
+
+url = 'https://generateNscore.github.io/htmlfilesforquiz/JS/clock.json'
+figures['clock'] = json.loads(urlopen(url).read())
+
+```
+
 </ul></ul>
+
 
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
