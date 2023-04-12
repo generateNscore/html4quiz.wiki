@@ -30,5 +30,5 @@ Script is too long to display here. Use the link on the title to get the script.
 
 ## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Nk002/Nk002/Nk002/index.html" target="_blank">Preview</a>
 
-<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk002/Nk001-1.png">
+<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Nk002/Nk002-1.png">
 <br>
