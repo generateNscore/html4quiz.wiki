@@ -182,16 +182,6 @@ a.saveResults()
 <li>Because every question sheet is different, it is not a problem the answer files is open to a whole class.</li></ul>
 <li>Another solution might be the Google drive, I have not used it fully but I know it is possible.</li></ul>
 <br>
-<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
-<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
-<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
-<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
-<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
-<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
-<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
-<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
-<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
-<br>
 
 ## H. Download Json file of Javascript code for figure contents
 
@@ -223,13 +213,26 @@ figures['clock'] = json.loads(urlopen(url).read())
 </ul></ul>
 
 
+<ul><li><a href="#1--getting-started">1.  Getting started</a></li>
+<li><a href="#2-specifying-method-of-converting-a-short-answer-to-a-set-of-choices">2. Specifying method of converting a short-answer to a set of choices</a></li>
+<li><a href="#3-multiple-choice-questions">3. Multiple-choice questions:</a></li>
+<li><a href="#4-adding-a-mathematical-expression-to-question-text">4. Adding a mathematical expression to question text</a></li>
+<li><a href="#5-making-choices-with-equations">5. Making choices with equations</a></li>
+<li><a href="#6-adding-a-figure-to-question">6. Adding a figure to question</a></li>
+<li><a href="#7-adding-a-personalized-figure-to-questions">7. Adding a personalized figure to questions</a></li>
+<li><a href="#8-adding-figures-in-choices">8. Adding figures in choices</a></li>
+<li><a href="#9-using-user-defined-functions">9. Using user defined functions</a></li></ul>
+<br>
+
+
+
 # 2. Specifying method of converting a short-answer to a set of choices
 This package was originally developed for short-answer questions and several mechanisms were added to convert a number to a set of choices.
 <ul><li>Unless you make a script for a set of choices, you can enjoy the mechanisms to convert questions by changing the flag, flagChoice, from False to True.</li>
 <li>To get the list of mechanisms, run the script below in Shell:</li></ul>
 
 ```python
-hf4q.makeChoices.fns
+h4q.makeChoices.fns
 
 ```
 
