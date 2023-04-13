@@ -4,7 +4,7 @@
 <li>I would appreciate if you could present proper acknowledgement where you acquired.</li>
 <br>
 
-# Ex001: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex001.py">Graphs of quadratic function</a>
+# Ex001: <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/Ex001/Ex001.py">Graphs of quadratic function</a>
 
 ## A. Script
 
@@ -39,15 +39,15 @@ QGs.append([Q, A, ('chap3', 'eq_graph1'), 'short'])
 
 ```
 
-<li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here.</a></li>
+<li>Unfolded code for the "graph" figure can be found <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/graph.py">here.</a></li>
 
-## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Ex001/Ex001/Ex001/index.html" target="_blank">Preview</a>
+## B. <a href="https://generateNscore.github.io/html4quiz/Examples/Ex001/Ex001/Ex001/index.html" target="_blank">Preview</a>
 
-<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-5.png">
+<img src="https://github.com/generateNscore/html4quiz/blob/main/img/ex2-5.png">
 <br>
 
 
-# Ex002: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex002.py">Addition with shapes</a>
+# Ex002: <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/Ex001/Ex002.py">Addition with shapes</a>
 
 ## A. Script
 
@@ -71,7 +71,7 @@ QGs.append([Q, A, ('chap10', 'udf_fraction_shapes1'), 'choice'])
 
 ```
 
-<li>Unfolded code for the "addFractions" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/addFractions.py">here.</a></li>
+<li>Unfolded code for the "addFractions" figure can be found <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/addFractions.py">here.</a></li>
 
 
 ```python
@@ -100,13 +100,13 @@ if __name__ == '__main__':
 
 ```
 
-## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Ex002/Ex002/Ex002/index.html" target="_blank">Preview</a>
+## B. <a href="https://generateNscore.github.io/html4quiz/Examples/Ex002/Ex002/Ex002/index.html" target="_blank">Preview</a>
 
-<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-6.png">
+<img src="https://github.com/generateNscore/html4quiz/blob/main/img/ex2-6.png">
 <br>
 
 
-# Ex003: <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/Ex001/Ex003.py">Division expression with integer</a>
+# Ex003: <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/Ex001/Ex003.py">Division expression with integer</a>
 
 ## A. Script
 
@@ -143,13 +143,13 @@ prms=[[50, 800], vStr]'''
 
 ```
 
-<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/htmlfilesforquiz/blob/main/Examples/graph.py">here</a></li>
+<li>Unfolded code for the "division" figure can be found <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/graph.py">here</a></li>
 
-## B. <a href="https://generateNscore.github.io/htmlfilesforquiz/Examples/Ex003/Ex003/Ex003/index.html" target="_blank">Preview</a>
+## B. <a href="https://generateNscore.github.io/html4quiz/Examples/Ex003/Ex003/Ex003/index.html" target="_blank">Preview</a>
 
 <li>The image below shows the result for 2 questions, one as short-answer and the other as multiple-choice, regarding elementary division expression:</li>
-<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7.png">
-<img src="https://github.com/generateNscore/htmlfilesforquiz/blob/main/img/ex2-7b.png">
+<img src="https://github.com/generateNscore/html4quiz/blob/main/img/ex2-7.png">
+<img src="https://github.com/generateNscore/html4quiz/blob/main/img/ex2-7b.png">
 <br>
 
 <ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li>
