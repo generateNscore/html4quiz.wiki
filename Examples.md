@@ -152,7 +152,7 @@ prms=[[50, 800], vStr]'''
 <img src="https://github.com/generateNscore/html4quiz/blob/main/img/ex2-7b.png">
 <br>
 
-<ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li>
+<ul><li>It would be a good practice if you try to modify the script above for other algebraic expressions, such as addition, subtraction, or multiplication?</li></ul>
 
 
 # Nk001: <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/Nk001/Nk001.py">Division an integer with another</a>
