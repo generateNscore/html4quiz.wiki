@@ -26,8 +26,8 @@ flagShuffling = False
 figures = {}
 STDs = {'12345678': 'abc def'}
 
-a = h4q.work('checkups1', 'Testing', STDs, QGs, flagPreview, flagChoice, flagShuffling)
-h4q.mkHTMLs(a, figures)
+a = h4q.work('checkups1', 'Testing', STDs, QGs, flagPreview, flagChoice, flagShuffling, figures)
+
 ```
 
 <ul><li>If you run the python file, a webpage will be opened as:</li>
@@ -155,8 +155,8 @@ a.saveWork()
 import html4quiz as h4q
 
 a=h4q.scoreAnswerFiles('checkups1/checkups1Work.pickle', 'checkups1_text')
-a.scoreThem()
-a.saveResults()
+#a.scoreThem() do not need this since 0.0.22
+#a.saveResults() do not need this since 0.0.22
 
 ```
 <ul>
@@ -193,7 +193,7 @@ After some trials, the procedure to upload/download Javascript codes for figures
 
 ```python
 
-figures = {'clock': h4q._common.getFigure('clock')}
+figures = {'clock': h4q._common.getResource('clock')}
 
 ```
 
