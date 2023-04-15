@@ -181,3 +181,14 @@ Script is too long to display here. Use the link on the title to get the script.
 
 <img src="https://github.com/generateNscore/html4quiz/blob/main/Examples/Nk002/Nk002-1.png">
 <br>
+
+
+# Nk003: <a href="https://github.com/generateNscore/html4quiz/blob/main/Examples/Nk003/Nk003.py">Vocabulary</a>
+
+## A. Script
+
+Use the link on the title to get the script.
+
+## B. <a href="https://generateNscore.github.io/html4quiz/Examples/Nk003/Nk003/Nk003/index.html" target="_blank">Preview</a>
+
+<br>
