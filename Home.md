@@ -205,7 +205,7 @@ figures = {'clock': h4q._common.getResource('clock')}
 import json
 from urllib.request import urlopen
 
-url = 'https://generateNscore.github.io/html4quiz/JS/clock.json'
+url = 'https://generateNscore.github.io/html4quiz/res/clock.json'
 figures['clock'] = json.loads(urlopen(url).read())
 
 ```
