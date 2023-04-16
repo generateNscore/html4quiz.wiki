@@ -96,34 +96,10 @@ QGs.append([Q, A, ('????', '???'), 'short'])
 
 ## C. Save the work
 
-<ul><li>Concluding this section requires one last item.</li>
-<ul><li>It is to save something important.</li>
-<li>The HTML files for the list of students are already saved in the folder with the designated name.</li>
-<li>Information to be saved further is the answers to all question sheets in a text file in the designated folder.</li>
-<ul><li>The name of the text files will be the first string argument passed to the instance of the class, work.</li>
-<li>At the end of the name, extra string, "Answers" will be attached without any spaces before extension.</li>
-<li>For example, the name of the text file will be "checkups1Answers.txt" for the first string argument being "checkups1".</li></ul>
-<li>In addition to the answers, a pickle file will be saved at the same time.</li>
-<ul><li>The name of the pickle file will be the first string argument mentioned above and followed by a string "Work" without any spaces before extension.</li>
-<li>For example, the name of the pickle file will be "checkups1Work.pickle" for the same example.</li></ul>
-<li>The pickle file will be used when the text files with student's answers are ready for scoring.</li>
-<li>To save them, you need one line of script at the end of code as:</li>
+<ul><li>Since version 0.0.22, this is done automatically, and there is nothing to worry about.</li>
+<li>Question sheets in HTML files and corresponding answer files are saved in folder, named in those provided as "Name".</li>
+<li>If the value of the variable flagPreview is True instead of question sheets in HTML files, preview for questions will be displayed as a HTML file.</li></ul>
 
-```python
-
-a.saveWork()
-
-```
-
-<ul><li>In the script above, the alphabet "a" is the name of the variable we used previously as an instance of class, work.</li>
-<ul><li>If you want to change it, change them accordingly from the beginning.</li></ul>
-<li>The script above means that the method saveWork(), which is part of package, is called to do the job.</li>
-<li>Before jump to save the work, there is one last flag to be discussed.</li>
-<li>It is about the variable, flagPreview.</li>
-<li>In the previous script, the variable was set True.</li>
-<ul><li>With the value of True for flagPreview, an error message will appear, because there is nothing to be saved.</li></ul>
-<li>Saving the work means that a set of question sheets in HTML files is generated and saved, this is the way the package was made.</li>
-</ul></ul>
 
 ## D. How to save answers to a file
 
