@@ -97,7 +97,7 @@ QGs.append([Q, A, ('????', '???'), 'short'])
 ## C. Save the work
 
 <ul><li>Since version 0.0.22, this is done automatically, and there is nothing to worry about.</li>
-<li>Question sheets in HTML files and corresponding answer files are saved in folder, named in those provided as "Name".</li>
+<li>Question sheets in HTML files and corresponding answer files are saved in folder, named in those provided as the first argument when an instance of the class work is called.</li>
 <li>If the value of the variable flagPreview is True instead of question sheets in HTML files, preview for questions will be displayed as a HTML file.</li></ul>
 
 
